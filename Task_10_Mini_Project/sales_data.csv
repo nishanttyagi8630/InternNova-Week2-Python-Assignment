@@ -1,0 +1,16 @@
+﻿Order_ID,Customer,Category,City,Quantity,Unit_Price,Discount
+5001,Amit,Electronics,Delhi,2,15000,10
+5002,Neha,Clothing,Noida,3,1200,5
+5003,Rohan,Electronics,Lucknow,1,22000,
+5004,Priya,Groceries,Delhi,5,450,0
+5005,Vikram,Furniture,Kanpur,1,8500,15
+5006,Ananya,Clothing,Delhi,4,1500,10
+5007,Kabir,Electronics,Noida,2,,5
+5008,Simran,Groceries,Lucknow,6,300,0
+5009,Rahul,Furniture,Delhi,2,9500,10
+5010,Sneha,Clothing,Kanpur,3,1800,
+5011,Dev,Electronics,Delhi,1,30000,12
+5012,Pooja,Groceries,Noida,8,250,5
+5013,Karan,Furniture,Lucknow,1,12000,10
+5014,Meera,Clothing,Delhi,2,2000,0
+5015,Arjun,Electronics,Kanpur,3,14000,8

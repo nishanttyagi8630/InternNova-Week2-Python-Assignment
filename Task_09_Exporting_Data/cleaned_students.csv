@@ -1,0 +1,13 @@
+Student_ID,Name,Department,Age,Marks,Attendance,Status
+101,Aarav,CSE,20,86.0,92.0,Excellent
+102,Priya,IT,21,91.0,95.0,Excellent
+103,Rohan,ECE,20,74.0,80.0,Good
+104,Neha,CSE,22,77.9,88.0,Good
+105,Kabir,ME,21,68.0,75.0,Needs Improvement
+106,Ananya,IT,20,95.0,98.0,Excellent
+107,Vikram,ECE,22,62.0,85.8,Needs Improvement
+108,Simran,CSE,21,88.0,90.0,Excellent
+109,Rahul,ME,20,55.0,70.0,Needs Improvement
+110,Sneha,IT,21,81.0,85.0,Good
+111,Dev,CSE,22,77.9,82.0,Good
+112,Pooja,ECE,20,79.0,89.0,Good
